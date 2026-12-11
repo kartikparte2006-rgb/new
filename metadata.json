@@ -1,0 +1,6 @@
+{
+  "name": "LearnMize — Offline Tech Coaching",
+  "description": "Offline career-transformation coaching by LearnMize (learnmize.com) for Data Science & Analytics with Gen AI, Full Stack Web Development + Generative AI Mastery, and Java + Data Structures & Algorithms.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

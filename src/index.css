@@ -1,0 +1,56 @@
+@import "tailwindcss";
+
+@theme {
+  --font-display: "Poppins", system-ui, -apple-system, sans-serif;
+  --font-sans: "Poppins", system-ui, -apple-system, sans-serif;
+  --font-mono: "JetBrains Mono", ui-monospace, monospace;
+}
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+    font-family: var(--font-sans);
+    background-color: #FFFFFF;
+    color: #111827;
+  }
+
+  h1, h2, h3, h4, .font-display {
+    font-family: var(--font-display);
+    text-wrap: balance;
+  }
+}
+
+.soft-card {
+  background-color: #FFFFFF;
+  box-shadow: 0 12px 32px -12px rgba(37, 99, 235, 0.08);
+}
+
+.soft-panel {
+  background-color: #F4F3FA;
+}
+
+@keyframes learnmize-marquee {
+  0% {
+    transform: translate3d(0, 0, 0);
+  }
+  100% {
+    transform: translate3d(-50%, 0, 0);
+  }
+}
+
+.learn-marquee-track {
+  animation: learnmize-marquee 34s linear infinite;
+  will-change: transform;
+}
+
+.learn-marquee-viewport:hover .learn-marquee-track,
+.learn-marquee-viewport:focus-within .learn-marquee-track,
+.learn-marquee-viewport[data-paused="true"] .learn-marquee-track {
+  animation-play-state: paused;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+}
